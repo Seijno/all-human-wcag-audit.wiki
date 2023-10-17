@@ -22,6 +22,7 @@ De volledige analysering is gedaan door de google Lighthouse extension en kwam m
 Ook images hebben geen goede of zelfs bij sommige geen alt text. Als ze wel een alt text hebben toegevoegd dan is het niet goed bijvoorbeeld:
  
 ![image](https://github.com/Seijno/all-human-wcag-audit/assets/104066080/31a3419e-93c4-43fc-ac5f-9b92f13021b8)
+
 (ter context, dit gaat over Halloween spullen)
 
 ## Slechtziende
