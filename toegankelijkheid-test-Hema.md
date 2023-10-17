@@ -19,21 +19,25 @@ De volledige analysering is gedaan door de google Lighthouse extension en kwam m
 
 Één van de grootste verbeterpunten van de toegankelijkheid voor de hema is Voor hun blinde publiek. Op dit moment kunnen blinde klanten verward worden door de screen reader, dit komt omdat in de code sommige buttons bijvoorbeeld ook "button" heten in plaats van een gepaste naam voor de functie van de knop.
 
-Ook images hebben geen goede of zelfs bij sommige geen alt text. Als ze wel een alt text hebben toegevoegd dan is het niet goed bijvoorbeeld: 
+Ook images hebben geen goede of zelfs bij sommige geen alt text. Als ze wel een alt text hebben toegevoegd dan is het niet goed bijvoorbeeld:
+ 
 ![image](https://github.com/Seijno/all-human-wcag-audit/assets/104066080/31a3419e-93c4-43fc-ac5f-9b92f13021b8)
 (ter context, dit gaat over Halloween spullen)
 
 ## Slechtziende
 
 Dit kopje geld voor zowel slechtziende als mensen die kleurenblind zijn. Op dit moment krijgen slechtziende niet de mogelijkheid om in te zoomen:
+
 ![image](https://github.com/Seijno/all-human-wcag-audit/assets/104066080/bfa02808-7c4e-4d0b-aeb8-f6170975ba76)
 
 Ook word er geen rekening gehouden met mensen die kleurenblind zijn. Zo zijn er kleine texten die niet duidelijk ervaren kunnen worden door deze mensen en bied het geen optie voor een ander kleurenschema.
+
 ![image](https://github.com/Seijno/all-human-wcag-audit/assets/104066080/b639abab-2329-47d1-8331-65b3aff75ffc)
 
 ## Code structuur
 
 In de code worden vaak classen gebruikt, helemaal niet erg natuurlijk... tenzij je het op deze manier gaat doen:
+
 ![image](https://github.com/Seijno/all-human-wcag-audit/assets/104066080/9fd19abc-6e21-4262-ba00-a44bf2b95e81)
 
 Verder heeft ook de nav problemen met de id's hierbij krijgt niet elk stukje zijn eigen id, dit gaat voor problemen zorgen.
