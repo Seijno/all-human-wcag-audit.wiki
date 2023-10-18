@@ -13,6 +13,7 @@ De volledige analysering is gedaan door de google Lighthouse extension en kwam m
 * screenreaders
 * Slechtziende
 * Code structuur
+* Keyboard test
 * kleur contrast test
 * Bron vermelding
 
@@ -43,6 +44,10 @@ In de code worden vaak classen gebruikt, helemaal niet erg natuurlijk... tenzij 
 ![image](https://github.com/Seijno/all-human-wcag-audit/assets/104066080/9fd19abc-6e21-4262-ba00-a44bf2b95e81)
 
 Verder heeft ook de nav problemen met de id's hierbij krijgt niet elk stukje zijn eigen id, dit gaat voor problemen zorgen.
+
+## Keyboard test
+
+Tijdens deze test word er de hele tijd op de tab knop gedrukt met de vraag of zo door de site heen genavigeerd kan worden. In dit geval was dit niet aan de hand, de site laat nergens zien waar de bezoeker is op de site tijdens drukken op de tab knop.
 
 ## kleur contrast test
 
