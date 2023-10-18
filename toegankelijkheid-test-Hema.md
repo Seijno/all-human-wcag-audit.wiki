@@ -48,7 +48,7 @@ Verder heeft ook de nav problemen met de id's hierbij krijgt niet elk stukje zij
 
 Voor deze test heb ik zelf onderzoek gedaan naar de hema site voor de kleur contrasten en of ze voldoen aan de AA eis (4,5:1), hier mijn bevindingen.
 
-### Geslaagd:
+### Goed contrast
 
 ![image](https://github.com/Seijno/all-human-wcag-audit/assets/104066080/e1b18962-c9ae-4dfb-926b-9c1910ffc802)
 
@@ -62,7 +62,7 @@ Voor deze test heb ik zelf onderzoek gedaan naar de hema site voor de kleur cont
 
 (4,8:1)
 
-### Gefaald:
+### slechte contrast
 ![image](https://github.com/Seijno/all-human-wcag-audit/assets/104066080/cb703fec-0d2f-404c-9e9b-89a6e46daaa8)
 
 (4,3:1)
