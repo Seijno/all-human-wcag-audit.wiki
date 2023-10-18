@@ -13,6 +13,7 @@ De volledige analysering is gedaan door de google Lighthouse extension en kwam m
 * screenreaders
 * Slechtziende
 * Code structuur
+* kleur contrast test
 * Bron vermelding
 
 ## Screenreaders
@@ -42,6 +43,38 @@ In de code worden vaak classen gebruikt, helemaal niet erg natuurlijk... tenzij 
 ![image](https://github.com/Seijno/all-human-wcag-audit/assets/104066080/9fd19abc-6e21-4262-ba00-a44bf2b95e81)
 
 Verder heeft ook de nav problemen met de id's hierbij krijgt niet elk stukje zijn eigen id, dit gaat voor problemen zorgen.
+
+## kleur contrast test
+
+Voor deze test heb ik zelf onderzoek gedaan naar de hema site voor de kleur contrasten en of ze voldoen aan de AA eis (4,5:1), hier mijn bevindingen.
+
+### Geslaagd:
+
+![image](https://github.com/Seijno/all-human-wcag-audit/assets/104066080/e1b18962-c9ae-4dfb-926b-9c1910ffc802)
+
+(5,2:1)
+
+![image](https://github.com/Seijno/all-human-wcag-audit/assets/104066080/704a626c-8f07-4d48-b830-4453bdee01a4)
+
+(12,8:1)
+
+![image](https://github.com/Seijno/all-human-wcag-audit/assets/104066080/58053633-7dd5-4684-8191-9cbccec184ae)
+
+(4,8:1)
+
+### Gefaald:
+![image](https://github.com/Seijno/all-human-wcag-audit/assets/104066080/cb703fec-0d2f-404c-9e9b-89a6e46daaa8)
+
+(4,3:1)
+
+![image](https://github.com/Seijno/all-human-wcag-audit/assets/104066080/1cbc8037-153a-4d4d-b86d-8b53c62f06ac)
+
+(2,7:1)
+
+![image](https://github.com/Seijno/all-human-wcag-audit/assets/104066080/456591cc-c69c-4b5b-a8a9-6b54a5a4eb6b)
+
+(3,3:1)
+
 
 ## Bron vermelding
 
